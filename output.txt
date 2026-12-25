@@ -1,0 +1,32 @@
+.read SQL_queries/average_price_per_town.sql
+SELECT town, ROUND(AVG(resale_price), 2) as average_price 
+FROM resale 
+GROUP BY town;
+town             average_price
+---------------  -------------
+ANG MO KIO       491798.71    
+BEDOK            496486.13    
+BISHAN           725438.59    
+BUKIT BATOK      515442.99    
+BUKIT MERAH      650312.4     
+BUKIT PANJANG    512319.38    
+BUKIT TIMAH      795799.41    
+CENTRAL AREA     707693.57    
+CHOA CHU KANG    499244.92    
+CLEMENTI         568562.06    
+GEYLANG          519328.88    
+HOUGANG          533390.85    
+JURONG EAST      481774.18    
+JURONG WEST      470740.5     
+KALLANG/WHAMPOA  606122.35    
+MARINE PARADE    565834.65    
+PASIR RIS        601219.55    
+PUNGGOL          555242.65    
+QUEENSTOWN       659538.19    
+SEMBAWANG        512154.85    
+SENGKANG         538637.91    
+SERANGOON        576725.49    
+TAMPINES         580643.63    
+TOA PAYOH        596111.25    
+WOODLANDS        490920.58    
+YISHUN           459848.21    
