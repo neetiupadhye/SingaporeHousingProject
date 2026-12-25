@@ -13,6 +13,9 @@ Data from data.gov.sg - [Resale Flat Prices based on Registration date from Jan-
 **Step 3: Data Analysis in SQL** 
 
 1. First we do exploratory data analysis to answer the following questions
+
 What is the distribution of average property prices across towns? 
+
 How many properties are available across Singapore's districts? 
+
 What is the price distribution within each district? 
